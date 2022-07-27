@@ -1,9 +1,9 @@
 Welcome to the tennisShop wiki!
 # Vision 
 We will make a Ecommerce for a new tennis shop based on the Og's brand web [https://www.ogsbrand.com/es/](https://www.ogsbrand.com/es/) using a web page in which we show our products and allow the easy buy of these for our clients
-##Purpose
+## Purpose
 To create a functional web app and upload to a hosting service
-##Objective
+## Objective
 Aply our programming habilitys for frontend and backend
 
 # Analysis

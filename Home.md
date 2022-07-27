@@ -30,5 +30,12 @@ The principal idea is create a home page, products page, login and register page
 # Planing
 
 ## Roles 
-Kimeru-kun: Backend
-GiBsy-kun: Frontend
+* Kimeru-kun: Backend
+* GiBsy-kun: Frontend
+
+## Task
+* Create the UML diagrams and mockup
+* create the home structure
+* create the products structure
+* create the login and register structure
+* link the javascript structure for the simple functionality

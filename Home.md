@@ -14,7 +14,7 @@ Develop a web shop to offer our products, the web shop has been a interactive we
 
 The principal idea is create a home page, products page, login and register page, bag page and buy process page.
 
-##Frontend
+## Frontend
 1. HTML, CSS and Javascript
 2. Responsive design 
 3. Use UML diagrams, Figma for the mockup

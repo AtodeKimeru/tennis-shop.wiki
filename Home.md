@@ -22,7 +22,7 @@ The principal idea is create a home page, products page, login and register page
 ## Backend
 1. Flask (python), Mysql
 
-#Extra tools
+# Extra tools
 * Host service (Shared hosting)
 * Continous integration
 

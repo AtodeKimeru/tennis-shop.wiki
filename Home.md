@@ -34,6 +34,6 @@ The principal idea is create a home page, products page, login and register page
 * GiBsy-kun: Frontend
 
 ## Task
-- [] Concept design
-* Visual design
-* Functionality design
+- [x] Concept design
+- Visual design
+- [ ] Functionality design
